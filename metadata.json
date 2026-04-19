@@ -1,0 +1,8 @@
+{
+  "name": "CRAzY PFS FotoBOX",
+  "description": "Try native image model effects with your webcam.",
+  "requestFramePermissions": [
+    "camera"
+  ],
+  "majorCapabilities": []
+}
